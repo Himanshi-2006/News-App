@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Himanshi-2006/News-App/static/css/main.efc9bf6c.css",
+    "main.js": "/Himanshi-2006/News-App/static/js/main.7e1ab832.js",
+    "static/js/453.46c27d4a.chunk.js": "/Himanshi-2006/News-App/static/js/453.46c27d4a.chunk.js",
+    "static/media/loading.gif": "/Himanshi-2006/News-App/static/media/loading.4ca501356a6e4b24ea98.gif",
+    "index.html": "/Himanshi-2006/News-App/index.html",
+    "main.efc9bf6c.css.map": "/Himanshi-2006/News-App/static/css/main.efc9bf6c.css.map",
+    "main.7e1ab832.js.map": "/Himanshi-2006/News-App/static/js/main.7e1ab832.js.map",
+    "453.46c27d4a.chunk.js.map": "/Himanshi-2006/News-App/static/js/453.46c27d4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.efc9bf6c.css",
+    "static/js/main.7e1ab832.js"
+  ]
+}
